@@ -10,4 +10,27 @@ echo "<p>Aceasta aplicatie iti permite sa planifici
  clara asupra a ceea ce vei manca. Nu mai pierzi timp 
  dimineata sa te gandesti ce gatesti — totul este 
  planificat dinainte.</p>";
+
 ?>
+
+<?php
+
+$numere = [12, 7, 5, 18, 24, 9, 11, 30, 2, 15];
+
+$pare = 0;
+$impare = 0;
+
+for ($i = 0; $i < count($numere); $i++) {
+
+    if ($numere[$i] % 2 == 0) {
+        echo $numere[$i] . " este număr par <br>";
+        $pare++;
+    } else {
+        echo $numere[$i] . " este număr impar <br>";
+        $impare++;
+    }
+}
+
+echo "<br>";
+echo "Numere pare: " . $pare . "<br>";
+echo "Numere impare: " . $impare;
