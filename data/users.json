@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "name": "gaby.daraban",
+        "email": "daraban.gabriela00@gmail.com",
+        "password": "$2y$10$Hu8B0zTsCjDN35LIYQCniuRuVtfw02RBiAXBSqlPi2teo7U.qkUES",
+        "created_at": "2026-06-02 07:57:44"
+    },
+    {
+        "id": 2,
+        "name": "Rotaru Inga",
+        "email": "darabangaby7@gmail.com",
+        "password": "$2y$10$21KsECjB6LlC.\/QLx37NlORco9zSbE2N8A6NNROYDxFnTVKKq0Zr2",
+        "created_at": "2026-06-02 12:48:29"
+    }
+]
